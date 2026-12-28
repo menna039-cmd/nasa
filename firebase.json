@@ -1,0 +1,49 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "astrodaily-a4c02a",
+          "appId": "1:989763687189:android:52e3e3dd10877f6cbbcf1c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "astrodaily-a4c02a",
+          "configurations": {
+            "android": "1:989763687189:android:52e3e3dd10877f6cbbcf1c",
+            "web": "1:989763687189:web:831168f3e89f7effbbcf1c"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "/{index.html,flutter_bootstrap.js,main.dart.js,flutter_service_worker.js,version.json}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}

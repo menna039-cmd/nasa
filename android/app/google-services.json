@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "989763687189",
+    "project_id": "astrodaily-a4c02a",
+    "storage_bucket": "astrodaily-a4c02a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989763687189:android:52e3e3dd10877f6cbbcf1c",
+        "android_client_info": {
+          "package_name": "com.example.astro_daily"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "989763687189-6halffdtmldpua68r248stb3bm4ga40q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.astro_daily",
+            "certificate_hash": "cf54c319b482fb26917b364d3bdceccbea120393"
+          }
+        },
+        {
+          "client_id": "989763687189-g7mv4a0disebvvavfef49gefs0vj5ngn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUUmv7VKyPnnv8pn9srcvm5FX5Bryirno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "989763687189-g7mv4a0disebvvavfef49gefs0vj5ngn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
